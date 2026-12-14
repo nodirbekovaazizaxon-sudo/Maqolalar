@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ILM VA OLAM | Maqola</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-atom"></i>
+                </span>
+                <span>ILM <b>VA OLAM</b></span>
+            </a>
+
+            <div class="nav-actions">
+                <select id="languageSelect">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+
+                <button class="icon-btn" id="themeBtn">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="article-page">
+
+        <div class="container">
+
+            <a href="index.html#articles" class="back-link">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span id="backText">Barcha maqolalar</span>
+            </a>
+
+            <div class="article-details">
+
+                <span class="detail-category" id="articleCategory">
+                    Koinot
+                </span>
+
+                <h1 id="articleTitle">
+                    Maqola sarlavhasi
+                </h1>
+
+                <div class="detail-info">
+
+                    <span>
+                        <i class="fa-solid fa-user"></i>
+                        <span id="authorText">ILM VA OLAM tahririyati</span>
+                    </span>
+
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        <span id="articleDate">09.12.2026</span>
+                    </span>
+
+                    <span>
+                        <i class="fa-regular fa-clock"></i>
+                        <span id="readingTime">5 daqiqa</span>
+                    </span>
+
+                </div>
+
+                <img
+                    src=""
+                    alt="Maqola rasmi"
+                    class="detail-image"
+                    id="articleImage"
+                >
+
+                <div class="article-body">
+
+                    <p class="article-intro" id="articleIntro"></p>
+
+                    <div id="articleContent"></div>
+
+                </div>
+
+                <div class="article-bottom">
+                    <a href="index.html#articles" class="btn-primary">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <span id="bottomBack">Maqolalarga qaytish</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-atom"></i>
+                </span>
+                <span>ILM <b>VA OLAM</b></span>
+            </a>
+
+            <p>© 2026 ILM VA OLAM</p>
+
+            <a href="#" class="top-link">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="article.js"></script>
+
+</body>
+</html>

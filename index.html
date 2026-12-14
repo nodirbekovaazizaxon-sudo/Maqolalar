@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILM VA OLAM | Ilmiy maqolalar portali</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+                <span>ILM <b>VA OLAM</b></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" data-i18n="home">Bosh sahifa</a>
+                <a href="#articles" data-i18n="articles">Maqolalar</a>
+                <a href="#categories" data-i18n="categories">Kategoriyalar</a>
+                <a href="#about" data-i18n="about">Biz haqimizda</a>
+            </nav>
+
+            <div class="nav-actions">
+                <select id="languageSelect" aria-label="Tilni tanlash">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+
+                <button class="icon-btn" id="themeBtn" aria-label="Rejimni almashtirish">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+
+                <button class="menu-btn" id="menuBtn" aria-label="Menyuni ochish">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-glow"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <div class="eyebrow">
+                        <span class="live-dot"></span>
+                        <span data-i18n="eyebrow">ILM OLAMI SIZNI KUTMOQDA</span>
+                    </div>
+
+                    <h1 data-i18n="heroTitle">
+                        Bilim bilan <span>kelajakni</span> kashf eting.
+                    </h1>
+
+                    <p data-i18n="heroDesc">
+                        Fan, texnologiya, tabiat va koinot haqidagi
+                        eng qiziqarli ilmiy maqolalar bir joyda.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#articles" class="btn-primary">
+                            <span data-i18n="explore">Maqolalarni o‘qish</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#categories" class="btn-outline" data-i18n="discover">
+                            Yo‘nalishlarni ko‘rish
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div>
+                            <h3>120+</h3>
+                            <p data-i18n="stat1">Maqolalar</p>
+                        </div>
+                        <div>
+                            <h3>08</h3>
+                            <p data-i18n="stat2">Yo‘nalishlar</p>
+                        </div>
+                        <div>
+                            <h3>03</h3>
+                            <p data-i18n="stat3">Tillar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1000" alt="Yer sayyorasi va koinot">
+                    <div class="image-label">
+                        <i class="fa-solid fa-earth-americas"></i>
+                        <div>
+                            <strong data-i18n="heroImageTitle">Koinotni kashf eting</strong>
+                            <small data-i18n="heroImageDesc">Bilim chegarasizdir</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section" id="categories">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label" data-i18n="sectionLabel">BILIM OLAMI</span>
+                        <h2 data-i18n="categoryTitle">Kategoriyalar</h2>
+                    </div>
+                    <p data-i18n="categoryDesc">O‘zingizga qiziqarli yo‘nalishni tanlang.</p>
+                </div>
+
+                <div class="category-grid">
+                    <button class="category-card active" data-category="all">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span data-i18n="all">Barchasi</span>
+                    </button>
+                    <button class="category-card" data-category="science">
+                        <i class="fa-solid fa-flask"></i>
+                        <span data-i18n="science">Ilm-fan</span>
+                    </button>
+                    <button class="category-card" data-category="technology">
+                        <i class="fa-solid fa-microchip"></i>
+                        <span data-i18n="technology">Texnologiya</span>
+                    </button>
+                    <button class="category-card" data-category="space">
+                        <i class="fa-solid fa-rocket"></i>
+                        <span data-i18n="space">Koinot</span>
+                    </button>
+                    <button class="category-card" data-category="nature">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span data-i18n="nature">Tabiat</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTICLES -->
+        <section class="section articles-section" id="articles">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="section-label" data-i18n="latest">YANGI MA'LUMOTLAR</span>
+                        <h2 data-i18n="latestTitle">So‘nggi maqolalar</h2>
+                    </div>
+
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="searchInput" placeholder="Maqola qidirish...">
+                    </div>
+                </div>
+
+                <div class="articles-grid" id="articlesGrid">
+
+                    <article class="article-card" data-category="space">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=700" alt="Galaktika">
+                            <span class="article-category" data-i18n="space">Koinot</span>
+                            <button class="favorite-btn" aria-label="Sevimlilarga qo‘shish">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 09.12.2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 5 min</span>
+                            </div>
+                            <h3 data-i18n="article1">Galaktikalar qanday paydo bo‘ladi?</h3>
+                            <p data-i18n="desc1">Koinotning sirli tuzilishi va galaktikalar shakllanishi haqida qiziqarli ma'lumotlar.</p>
+                            <button class="read-more" data-i18n="read" data-article="1">Batafsil o‘qish <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+
+                    <article class="article-card" data-category="technology">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700" alt="Sun'iy intellekt">
+                            <span class="article-category" data-i18n="technology">Texnologiya</span>
+                            <button class="favorite-btn" aria-label="Sevimlilarga qo‘shish">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 08.12.2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 7 min</span>
+                            </div>
+                            <h3 data-i18n="article2">Sun'iy intellekt kelajagimizni qanday o‘zgartiradi?</h3>
+                            <p data-i18n="desc2">Sun'iy intellektning kundalik hayot va zamonaviy texnologiyalardagi o‘rni.</p>
+                            <button class="read-more" data-i18n="read" data-article="2">Batafsil o‘qish <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+
+                    <article class="article-card" data-category="nature">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="O'rmon">
+                            <span class="article-category" data-i18n="nature">Tabiat</span>
+                            <button class="favorite-btn" aria-label="Sevimlilarga qo‘shish">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 07.12.2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 4 min</span>
+                            </div>
+                            <h3 data-i18n="article3">O‘rmonlar tabiat uchun nima sababdan muhim?</h3>
+                            <p data-i18n="desc3">Daraxtlar, kislorod va tabiat muvozanatining o‘zaro bog‘liqligi.</p>
+                            <button class="read-more" data-i18n="read" data-article="3">Batafsil o‘qish <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+
+                    <article class="article-card" data-category="science">
+                        <div class="article-image">
+                            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=700" alt="Laboratoriya">
+                            <span class="article-category" data-i18n="science">Ilm-fan</span>
+                            <button class="favorite-btn" aria-label="Sevimlilarga qo‘shish">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <span><i class="fa-regular fa-calendar"></i> 06.12.2026</span>
+                                <span><i class="fa-regular fa-clock"></i> 6 min</span>
+                            </div>
+                            <h3 data-i18n="article4">Ilmiy tajribalar dunyoni qanday o‘zgartirgan?</h3>
+                            <p data-i18n="desc4">Insoniyat taraqqiyotiga katta ta'sir ko‘rsatgan ilmiy kashfiyotlar.</p>
+                            <button class="read-more" data-i18n="read" data-article="4">Batafsil o‘qish <i class="fa-solid fa-arrow-right"></i></button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p id="noResults" class="no-results" data-i18n="noResults" hidden>Maqolalar topilmadi.</p>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about-section" id="about">
+            <div class="container about-content">
+                <div class="about-icon"><i class="fa-solid fa-atom"></i></div>
+                <span class="section-label" data-i18n="aboutLabel">BIZNING MAQSADIMIZ</span>
+                <h2 data-i18n="aboutTitle">Bilim — eng katta boylik.</h2>
+                <p data-i18n="aboutDesc">
+                    ILM VA OLAM — ilmiy bilimlarni sodda va ommabop shaklda
+                    taqdim etishga mo‘ljallangan axborot portali.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ARTICLE MODAL -->
+    <div class="modal" id="articleModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span class="section-label" data-i18n="modalLabel">ILM VA OLAM</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalText"></p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-atom"></i></span>
+                <span>ILM <b>VA OLAM</b></span>
+            </a>
+            <p data-i18n="footer">© 2026 ILM VA OLAM. Barcha huquqlar himoyalangan.</p>
+            <a href="#home" class="top-link"><i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
